@@ -22,6 +22,9 @@ class BasePage:
     def get_current_url(self):
         return self.driver.current_url
 
+    def open_url(self, url):
+        return self.driver.get(url)
+    
     def scroll_to_element(self, element):
         self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", element)
 
